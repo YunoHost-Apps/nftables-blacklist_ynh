@@ -7,7 +7,7 @@ name = "nftables blacklist"
 description.en = "A script to ban large numbers of IP addresses published in blocklists, associated with countries or Autonomous Systems (AS)"
 description.fr = "Un script pour bannir de grands nombres d'adresses IP publiées dans des listes de blocage, associées à des pays ou des Systèmes Autonomes (AS)"
 
-version = "2026.11.09~ynh1"
+version = "2026.12.15~ynh1"
 
 maintainers = ["tituspijean"]
 
@@ -35,8 +35,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/trick77/nftables-blacklist/archive/4a7bcfa32a9caf1e156ba255418a5305c3624698.tar.gz"
-    sha256 = "14b820d9e5b64fc6b3b39ea19f9b4371564c679d2f4c3961538037386bed8819"
+    url = "https://github.com/trick77/nftables-blacklist/archive/956ec71be3f5d2cdea8a2f8e955473a3f4436b15.tar.gz"
+    sha256 = "928cf3af653e6ca2eec3a4ce3266614b85de2dc1a47727d5847c49803c47cc95"
     autoupdate.strategy = "latest_github_commit"
 
     [resources.system_user]
